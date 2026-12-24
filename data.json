@@ -1,0 +1,126 @@
+{
+  "doctors": [
+    {
+      "id": 1,
+      "full_name": "Иванов И.И.",
+      "specialty": "Терапевт"
+    },
+    {
+      "id": 2,
+      "full_name": "Петрова А.С.",
+      "specialty": "Хирург"
+    },
+    {
+      "id": 3,
+      "full_name": "Смирнов К.В.",
+      "specialty": "Невролог"
+    },
+    {
+      "id": 4,
+      "full_name": "Козлова М.Д.",
+      "specialty": "Офтальмолог"
+    },
+    {
+      "id": 5,
+      "full_name": "Волков Д.А.",
+      "specialty": "Кардиолог"
+    },
+    {
+      "id": 6,
+      "full_name": "Соколова Е.П.",
+      "specialty": "Отоларинголог"
+    },
+    {
+      "id": 7,
+      "full_name": "Морозов А.Н.",
+      "specialty": "Эндокринолог"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1001,
+      "patient_name": "Алексеев П.С.",
+      "status": "Подтвержден",
+      "price": 1200.0,
+      "schedule": {
+        "id": 101,
+        "date_time": "2026-05-14 09:30",
+        "room": 204,
+        "doctor": {
+          "id": 1,
+          "full_name": "Иванов И.И.",
+          "specialty": "Терапевт"
+        },
+        "status": "Занят"
+      }
+    },
+    {
+      "id": 1002,
+      "patient_name": "Белова О.Н.",
+      "status": "Подтвержден",
+      "price": 1800.0,
+      "schedule": {
+        "id": 102,
+        "date_time": "2026-05-14 11:00",
+        "room": 312,
+        "doctor": {
+          "id": 2,
+          "full_name": "Петрова А.С.",
+          "specialty": "Хирург"
+        },
+        "status": "Занят"
+      }
+    },
+    {
+      "id": 1003,
+      "patient_name": "Григорьев В.М.",
+      "status": "Подтвержден",
+      "price": 1650.0,
+      "schedule": {
+        "id": 103,
+        "date_time": "2026-05-14 13:15",
+        "room": 108,
+        "doctor": {
+          "id": 3,
+          "full_name": "Смирнов К.В.",
+          "specialty": "Невролог"
+        },
+        "status": "Занят"
+      }
+    },
+    {
+      "id": 1004,
+      "patient_name": "Дмитриева К.А.",
+      "status": "Подтвержден",
+      "price": 1500.0,
+      "schedule": {
+        "id": 104,
+        "date_time": "2026-05-14 15:00",
+        "room": 215,
+        "doctor": {
+          "id": 4,
+          "full_name": "Козлова М.Д.",
+          "specialty": "Офтальмолог"
+        },
+        "status": "Занят"
+      }
+    },
+    {
+      "id": 1005,
+      "patient_name": "Егоров С.И.",
+      "status": "Подтвержден",
+      "price": 2100.0,
+      "schedule": {
+        "id": 105,
+        "date_time": "2026-05-14 16:40",
+        "room": 305,
+        "doctor": {
+          "id": 5,
+          "full_name": "Волков Д.А.",
+          "specialty": "Кардиолог"
+        },
+        "status": "Занят"
+      }
+    }
+  ]
+}
